@@ -57,37 +57,6 @@ export default function LandingPage() {
           </Link>
         </div>
       </main>
-
-      {/* Footer preview strip — mimics the app's own row style, so the landing page previews the product itself */}
-      <div
-        className="px-6 pb-10 max-w-lg mx-auto w-full"
-      >
-        <div
-          className="border rounded-lg overflow-hidden"
-          style={{ borderColor: 'var(--color-border)' }}
-        >
-          {[
-            { title: 'Fix login redirect loop', status: 'var(--color-text-dim)', priority: 'high' },
-            { title: 'Add pagination to issues list', status: 'var(--color-success)', priority: 'medium' },
-            { title: 'Update dashboard stat cards', status: 'var(--color-warning)', priority: 'medium' },
-          ].map((row, i) => (
-            <div
-              key={i}
-              className="flex items-center gap-3 px-4 py-3 border-b last:border-b-0 text-left"
-              style={{ borderColor: 'var(--color-border)' }}
-            >
-              <span
-                className="w-2 h-2 rounded-full shrink-0"
-                style={{ backgroundColor: row.status }}
-              />
-              <span className="flex-1 text-sm truncate">{row.title}</span>
-              <span className="text-xs" style={{ color: 'var(--color-text-dim)' }}>
-                {row.priority}
-              </span>
-            </div>
-          ))}
-        </div>
-      </div>
     </div>
   )
 }
