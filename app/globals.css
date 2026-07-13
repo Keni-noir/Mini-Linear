@@ -1,8 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-bg: #0e0e10;
+  --color-surface: #17171a;
+  --color-border: #26262b;
+  --color-text: #ededef;
+  --color-text-dim: #8a8a8f;
+  --color-accent: #5e6ad2;
+  --color-danger: #eb5757;
+  --color-warning: #f2994a;
+  --color-success: #4cb782;
 }
 
 @theme inline {
@@ -20,7 +27,8 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: -apple-system, "Inter", ui-sans-serif, system-ui, sans-serif;
+  font-size: 13px;
 }
