@@ -97,7 +97,7 @@ The practical benefit: authorization can't be bypassed by going around the Next.
 
 ## Assumptions
 
-- A single flat list of issues shared across all authenticated users (no per-team/workspace scoping), since the brief didn't require multi-tenancy.
+- A single flat list of issues shared across all authenticated users (no per-team/workspace scoping), since the brief didn't require multi-tenancy. As a result, **newly registered users will see existing seeded/demo issues immediately** — this is expected shared-tracker behavior, not a bug, and mirrors how a real team tracker works (one shared board, not a private list per user).
 - One assignee per issue (not multiple), matching Linear's own convention and keeping the schema simpler.
 - "Overdue" excludes closed issues — a closed issue past its due date is not flagged as overdue.
 - Email confirmation is disabled in Supabase Auth for development/demo purposes, so registration returns an immediately usable session.
